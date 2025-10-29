@@ -2,14 +2,16 @@
 <html lang="en">
 <head>
 	<title>Portfolio - John KLUTSE</title>
-<link rel="icon" href="images/logo_jbk.jpg" type="image/gif" />
+<link rel="icon" href="images/logo.png" type="image/gif" />
 
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="description" content="Découvrez le portfolio de John KLUTSE, développeur full-stack, développeur no-code, designer graphique et communication digitale. Transformez vos idées en projets réussis grâce à mes compétences en création de sites web, applications web et SEO.">
 	
 	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
 
 	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	
 
 	<link rel="stylesheet" href="css/animate.css">
 	
@@ -164,9 +166,9 @@
 	
 	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light site-navbar-target" id="ftco-navbar">
 		<div class="container">
-			<a class="navbar-brand" href="index.php"><span>JB</span>K</a>
+			<a class="navbar-brand" href="index.php">JBK</a>
 			<button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-				<span class="oi oi-menu"></span> Menu
+				<span class="oi oi-menu">Menu</span>
 			</button>
 
 			<div class="collapse navbar-collapse" id="ftco-nav">
@@ -187,35 +189,16 @@
 			<div class="slider-item">
 				<div class="overlay"></div>
 				<div class="container-fluid px-md-0">
-					<div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-						<div class="one-third order-md-last img" style="background-image:url(images/jbk01.png);">
-							<div class="overlay"></div>
-							<div class="overlay-1"></div>
-						</div>
-						<div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-							<div class="text">
-								<span class="subheading"></span>
-								<h1 class="mb-4 mt-3">Designer <span>Développeur Web SEO</span> &amp; <span>Community Manager</span></h1>
-								<p><a href="wa.me/+22953440531" class="btn btn-primary">Contactez-moi</a></p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-
-			<div class="slider-item">
-				<div class="overlay"></div>
-				<div class="container-fluid px-md-0">
 					<div class="row d-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-						<div class="one-third order-md-last img" style="background-image:url(images/jbk2.png);">
+						<div class="one-third order-md-last img" style="background-image:url(images/jbk-02.png);">
 							<div class="overlay"></div>
 							<div class="overlay-1"></div>
 						</div>
-						<div class="one-forth d-flex align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+						<div class="one-forth d-flex align-items-center ftco-animate" data-scrollax=" properties: { translateY: '50%' }">
 							<div class="text">
-								<span class="subheading">Je conçois vos sites &amp; je crée votre marque</span>
-								<h1 class="mb-4 mt-3">Je suis <span>John</span> C'est mon travail préféré.</h1>
-								<p><a href="https://wa.me/+22953440531" target="_blank" class="btn btn-primary">Contactez-moi</a></p>
+								<h4 class="mb-4 mt-3">Je conçois vos sites &amp; je crée votre marque</h4>
+								<h1 class="mb-4 mt-3">C'est mon travail préféré.</h1>
+								<p><a href="https://wa.me/+2290153440531" target="_blank" class="btn btn-primary">Contactez-moi</a></p>
 							</div>
 						</div>
 					</div>
@@ -223,54 +206,13 @@
 			</div>
 		</div>
 	</section>
-
-	<section class="ftco-counter img bg-light" id="section-counter">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-4 justify-content-center counter-wrap ftco-animate">
-					<div class="block-18 d-flex">
-						<div class="icon d-flex justify-content-center align-items-center">
-							<span class="flaticon-suitcase"></span>
-						</div>
-						<div class="text">
-							<strong class="number" data-number="750">0</strong>
-							<span>Projet Complet</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 justify-content-center counter-wrap ftco-animate">
-					<div class="block-18 d-flex">
-						<div class="icon d-flex justify-content-center align-items-center">
-							<span class="flaticon-loyalty"></span>
-						</div>
-						<div class="text">
-							<strong class="number" data-number="3">0</strong>
-							<span>Clients Heureux</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 justify-content-center counter-wrap ftco-animate">
-					<div class="block-18 d-flex">
-						<div class="icon d-flex justify-content-center align-items-center">
-							<span class="flaticon-calendar"></span>
-						</div>
-						<div class="text">
-							<strong class="number" data-number="2">0</strong>
-							<span>Années d'expériences</span>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
 	<section class="ftco-about ftco-section ftco-no-pt ftco-no-pb" id="about-section">
 		<div class="container">
 			<div class="row d-flex no-gutters">
-				<div class="col-md-6 col-lg-5 d-flex">
+				 <div class="col-md-6 col-lg-5 d-flex">
 					<div class="img-about img d-flex align-items-stretch">
 						<div class="overlay"></div>
-						<div class="img d-flex align-self-stretch align-items-center" style="background-image:url(images/about-.jpg);">
+						<div class="img d-flex align-self-stretch align-items-center" style="background-image:url(images/.png);">
 						</div>
 					</div>
 				</div>
@@ -280,60 +222,32 @@
 							<div class="col-md-12 heading-section ftco-animate">
 								<span class="subheading">A propos de moi</span>
 								<h2 class="mb-4" style="font-size: 34px; text-transform: capitalize;">A Propos</h2>
-								<p>Je suis John KLUTSE, un passionné de la technologie et de l'innovation digitale, avec une expertise
+								<p style="color:black;">Je suis John KLUTSE, un passionné de la technologie et de l'innovation digitale, avec une expertise
 									dans plusieurs domaines clés du développement et du marketing digital. Fort de mes compétences en <strong>full-stack development</strong>, 
 								<strong>no-code</strong>, <strong>design graphique</strong>, <strong>Community mamagement</strong> et <strong>référencement SEO</strong>, je propose
 								des solutions sur mesure pour accompagner les entreprises et entrepreneurs dans leur transformation digitale. <br> 
 								Grâce à ma capacité à m'adapter rapidement aux dernières tendances et technologies, j'aide mes clients à atteindre leurs objectifs en ligne en leur offrant des services complets tels que:
 								<ul style="list-style-type:square;">
-									<li ><strong style="color:blue;">Création de sites web</strong> performants et esthétiques</li>
-									<li ><strong style="color:blue;">Développement no-code</strong> pour des solutions rapides et efficaces</li>
+									<li ><strong style="color:blue;">Création de sites web</strong> <span style="color:black;">performants et esthétiques</span></li>
+									<li ><strong style="color:blue;">Développement no-code</strong> <span style="color:black;">pour des solutions rapides et efficaces</span></li>
 									<li ><strong style="color:blue;">Développement d'applications web et moblies</strong></li>
-									<li ><strong style="color:blue;">Community management</strong> et gestion de réseaux sociaux</li>
-									<li ><strong style="color:blue;">Design graphique</strong> pour des visuels percutants</li>
-									<li ><strong style="color:blue;">Rédaction web et SEO</strong> pour booster leur visibilité en ligne</li>
+									<li ><strong style="color:blue;">Community management</strong> <span style="color:black;">et gestion de réseaux sociaux</span></li>
+									<li ><strong style="color:blue;">Design graphique</strong> <span style="color:black;">pour des visuels percutants</span></li>
+									<li ><strong style="color:blue;">Rédaction web et SEO</strong> <span style="color:black;">pour booster leur visibilité en ligne</span></li>
 								</ul> <br>
-								En tant qu'entrepreneur, j'ai à coeur de partager mes connaissances à travers des <strong>formations digitales et web</strong> pour aider les jeunes professionnels à se développer dans ce secteur en constante évolution. <br>
+								<p style="color:black;">En tant qu'entrepreneur, j'ai à coeur de partager mes connaissances à travers des <strong>formations digitales et web</strong> pour aider les jeunes professionnels à se développer dans ce secteur en constante évolution. <br>
 								<span class=""></span><strong>Mon objectif ?</strong> Offrir des soutions digitales innovantes et sur mesure pour chaque projet, tout en guidant mes clients vers une croissance durable et une visibilté accrue.
-								Que vous ayez besoin d'un site web, d'une application mobile, ou d'une stratégie de communication, je suis là pour vous accompagner à chaque étape.</p>
+								Que vous ayez besoin d'un site web, d'une application mobile, ou d'une stratégie de communication, je suis là pour vous accompagner à chaque étape.</p></p>
 
 								<ul class="about-info mt-4 px-md-0 px-2">
-									<li class="d-flex"><span>Nom Complet:</span> <span>John Sêmeon Benjamin Kokou Ishegoun KLUTSE</span></li>
+									<li class="d-flex"><span>Nom:</span> <span>John KLUTSE</span></li>
 									<!-- <li class="d-flex"><span>Date of birth:</span> <span>January 01, 1990</span></li> -->
 									<li class="d-flex"><span>Adresse:</span> <span>Bénin, Porto-Novo | Cotonou</span></li>
 									<!-- <li class="d-flex"><span>Zip code:</span> <span>1000</span></li> -->
 									<li class="d-flex"><span>Email:</span> <span>johnklutse023@gmail.com</span></li>
-									<li class="d-flex"><span>Téléphone: </span> <span>+229 53440531 | 61973274</span></li>
+									<li class="d-flex"><span>Téléphone: </span> <span>+229 0153440531 | 0161973274</span></li>
 								</ul>
 							</div>
-							<!-- <div class="col-md-12">
-								<div class="my-interest d-lg-flex w-100">
-									<div class="interest-wrap d-flex align-items-center">
-										<div class="icon d-flex align-items-center justify-content-center">
-											<span class="flaticon-listening"></span>
-										</div>
-										<div class="text">Music</div>
-									</div>
-									<div class="interest-wrap d-flex align-items-center">
-										<div class="icon d-flex align-items-center justify-content-center">
-											<span class="flaticon-suitcases"></span>
-										</div>
-										<div class="text">Travel</div>
-									</div>
-									<div class="interest-wrap d-flex align-items-center">
-										<div class="icon d-flex align-items-center justify-content-center">
-											<span class="flaticon-video-player"></span>
-										</div>
-										<div class="text">Movie</div>
-									</div>
-									<div class="interest-wrap d-flex align-items-center">
-										<div class="icon d-flex align-items-center justify-content-center">
-											<span class="flaticon-football"></span>
-										</div>
-										<div class="text">Sports</div>
-									</div>
-								</div>
-							</div> -->
 						</div>
 					</div>
 				</div>
@@ -347,18 +261,17 @@
 				<div class="col-md-12 heading-section text-center ftco-animate">
 					<span class="subheading">Compétences</span>
 					<h2 class="mb-4">Mes Compétences</h2>
-					<p><i><strong> Découvrez une gamme de savoir-faire pour répondre à vos besoins en matière de technologie,
-                        de communication et d'entrepreneuriat.
-                    </strong></i></p>
+					<p style="color:black;"><i> Découvrez une gamme de savoir-faire pour répondre à vos besoins en matière de technologie,
+                        de communication et d'entrepreneuriat.</i></p>
 				</div>
 			</div>
 			<div class="row progress-circle mb-5 ftco-animate">
 			    <div class="col-lg-4 mb-4">
 					<div class="bg-white rounded-lg shadow p-4">
-						<h2 class="h5 font-weight-bold text-center mb-4">VS CODE</h2>
+						<h2 class="h5 font-weight-bold text-center mb-4"></h2>
 
 						<!-- Progress bar 1 -->
-								<div><img class="w-100 h-100 d-flex align-items-center" src="images/Vs_code.png" alt=""></div>
+								<div><img class="w-100 h-100 d-flex align-items-center" src="images/Vs_code.png" title="VS CODE"></div>
 						<!-- END -->
 
 					</div>
@@ -366,10 +279,10 @@
 
 				<div class="col-lg-4 mb-4">
 					<div class="bg-white rounded-lg shadow p-4">
-						<h2 class="h5 font-weight-bold text-center mb-4">Laravel</h2>
+						<h2 class="h5 font-weight-bold text-center mb-4"></h2>
 
 						<!-- Progress bar 1 -->
-								<div><img class="w-100 h-100 d-flex align-items-center" src="images/laravel.png" alt=""></div>
+								<div><img class="w-100 h-100 d-flex align-items-center" src="images/laravel.png" title="Laravel"></div>
 						<!-- END -->
 
 					</div>
@@ -377,10 +290,10 @@
 				
 				<div class="col-lg-4 mb-4">
 					<div class="bg-white rounded-lg shadow p-4">
-						<h2 class="h5 font-weight-bold text-center mb-4">XAMPP</h2>
+						<h2 class="h5 font-weight-bold text-center mb-4"></h2>
 
 						<!-- Progress bar 1 -->
-								<div><img class="w-100 h-100 d-flex align-items-center" src="images/xampp.png" alt=""></div>
+								<div><img class="w-100 h-100 d-flex align-items-center" src="images/xampp.png" title="XAMPP"></div>
 						<!-- END -->
 
 					</div>
@@ -388,10 +301,10 @@
 
 				<div class="col-lg-4 mb-4">
 					<div class="bg-white rounded-lg shadow p-4">
-						<h2 class="h5 font-weight-bold text-center mb-4">Wordpress</h2>
+						<h2 class="h5 font-weight-bold text-center mb-4"></h2>
 
 						<!-- Progress bar 1 -->
-								<div><img class="w-100 h-100 d-flex align-items-center" src="images/wordpress.png" alt=""></div>
+								<div><img class="w-100 h-100 d-flex align-items-center" src="images/wordpress.png" title="Wordpress"></div>
 						<!-- END -->
 
 					</div>
@@ -399,10 +312,10 @@
 
 				<div class="col-lg-4 mb-4">
 					<div class="bg-white rounded-lg shadow p-4">
-						<h2 class="h5 font-weight-bold text-center mb-4">Photoshop</h2>
+						<h2 class="h5 font-weight-bold text-center mb-4"></h2>
 
 						<!-- Progress bar 1 -->
-								<div><img class="w-100 h-100 d-flex align-items-center" src="images/Photoshop.png" alt=""></div>
+								<div><img class="w-100 h-100 d-flex align-items-center" src="images/Photoshop.png" title="Photoshop"></div>
 						<!-- END -->
 
 					</div>
@@ -410,10 +323,10 @@
 
 				<div class="col-lg-4 mb-4">
 					<div class="bg-white rounded-lg shadow p-4">
-						<h2 class="h5 font-weight-bold text-center mb-4">Notion</h2>
+						<h2 class="h5 font-weight-bold text-center mb-4"></h2>
 
 						<!-- Progress bar 1 -->
-								<div><img class="w-100 h-100 d-flex align-items-center" src="images/notion.png" alt=""></div>
+								<div><img class="w-100 h-100 d-flex align-items-center" src="images/notion.png" title="Notion"></div>
 						<!-- END -->
 
 					</div>
@@ -425,9 +338,9 @@
 		<div class="container">
 			<div class="row justify-content-center">
 				<div class="col-md-12 heading-section text-center ftco-animate mb-5">
-					<span class="subheading">I am grat at</span>
+					<span class="subheading">Services</span>
 					<h2 class="mb-4">Nous offrons des services exceptionnels à nos clients</h2>
-					<p><i>Des solutions sur mesure pour vos besoins</i></p>
+					<p style="color:black;"><i>Des solutions sur mesure pour vos besoins</i></p>
 				</div>
 			</div>
 
@@ -478,7 +391,7 @@
 			<div class="row">
 				<div class="col-md-6 col-lg-3">
 					<div class="media block-6 services d-block bg-white rounded-lg shadow ftco-animate">
-						<div class="icon shadow d-flex align-items-center justify-content-center"><span class="flaticon-bullhorn"></span></div>
+						<div class="icon shadow d-flex align-items-center justify-content-center"><span class="flaticon-advertising"></span></div>
 						<div class="media-body">
 							<h3 class="heading mb-3">Community Manager</h3>
 							<p>Dynamisez votre présence sur les réseaux sociaux! <br>
@@ -509,7 +422,7 @@
 				</div>
 				<div class="col-md-6 col-lg-3">
 					<div class="media block-6 services d-block bg-white rounded-lg shadow ftco-animate">
-						<div class="icon shadow d-flex align-items-center justify-content-center"><span class="flaticon-consulting"></span></div>
+						<div class="icon shadow d-flex align-items-center justify-content-center"><span class="flaticon-suitcase"></span></div>
 						<div class="media-body">
 							<h3 class="heading mb-3">Formation Digitale et Web</h3>
 							<p>Envie de maîtriser les outils numériques?<br>J'organise des formations personnalisées pour vous aider à développer vos compérences en digital et web. 
@@ -530,7 +443,7 @@
 						<p>Vous êtes au bon endroit! Je suis à votre disposition pour discuter de vos idées et vous accompagner dans leur réalisation.
                             Que ce soit pour un besoin en stratégie digitale, communication ou gestion de projet, n'hésitez pas à me contacter. Ensemble, nous pouvons transformer vos ambitions en succès concrets.
                         </p>
-						<p class="mb-0"><a href="https://wa.me/+22953440531?text=Bonjour%20JBK" target="_blank" class="btn btn-white py-3 px-4">Contactez-moi</a></p>
+						<p class="mb-0"><a href="https://wa.me/+22953440531?text=Bonjour%20M.%20John" target="_blank" class="btn btn-white py-3 px-4">Contactez-moi</a></p>
 					</div>
 				</div>
 				<div class="col-md-4 col-lg-4 col-sm-4 d-flex align-items-end">
@@ -546,16 +459,16 @@
 				<div class="col-md-12 heading-section text-center ftco-animate">
 					<span class="subheading">Réalisations</span>
 					<h2 class="mb-4">Nos Projets</h2>
-					<p><i>Des solutions digitales innovantes pour transformez votre entreprise</i></p>
+					<p style="color:black;"><i>Des solutions digitales innovantes pour transformez votre entreprise</i></p>
 				</div>
 			</div>
 			<div class="row">
 				<div class="col-md-3">
-					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet1.png);">
+					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/brand1.jpg);">
 						<div class="overlay"></div>
 						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
+							<h3><a href="images/brand1.jpg">Branding</a></h3>
+							
 						</div>
 					</div>
 				</div>
@@ -563,17 +476,17 @@
 					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet2.png);">
 						<div class="overlay"></div>
 						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
+							<h3><a href="images/projet2.png">Affiche</a></h3>
+							
 						</div>
 					</div>
 				</div>
 				<div class="col-md-3">
-					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet3.jpg);">
+					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/ma_bannière.png);">
 						<div class="overlay"></div>
 						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
+							<h3><a href="images/ma_bannière.png">Bannière</a></h3>
+							
 						</div>
 					</div>
 				</div>
@@ -581,8 +494,8 @@
 					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet4.jpg);">
 						<div class="overlay"></div>
 						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
+							<h3><a href="images/projet4.jpg">Bannière</a></h3>
+							
 						</div>
 					</div>
 				</div>
@@ -590,17 +503,8 @@
 					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet5.png);">
 						<div class="overlay"></div>
 						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-3">
-					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet6.png);">
-						<div class="overlay"></div>
-						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
+							<h3><a href="images/projet5.png">Happy Water</a></h3>
+							<em style="color:orange;">Happy Watter est une entreprise de fabrication d'eau</em>
 						</div>
 					</div>
 				</div>
@@ -608,8 +512,8 @@
 					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet7.jpg);">
 						<div class="overlay"></div>
 						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
+							<h3><a href="images/projet7.jpg">Phanie Beauty</a></h3>
+							
 						</div>
 					</div>
 				</div>
@@ -617,47 +521,48 @@
 					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet8.png);">
 						<div class="overlay"></div>
 						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
+							<h3><a href="images/projet8.png">Logo</a></h3>
+							
 						</div>
 					</div>
 				</div>
 				<div class="col-md-6">
-					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet1.png);">
+					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/likep.png);">
 						<div class="overlay"></div>
 						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
+							<h3><a href="images/likep.png">LIKE PLUS Agence de communication</a></h3>
+							
 						</div>
 					</div>
 				</div>
 				<div class="col-md-6">
-					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet1.png);">
+					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/sbc.png);">
 						<div class="overlay"></div>
 						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
+							<h3><a href="images/sbc.png">Agence de voyage</a></h3>
+							
 						</div>
 					</div>
 				</div>
 				<div class="col-md-6">
-					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet1.png);">
+					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/food_planet.png);">
 						<div class="overlay"></div>
 						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
+							<h3><a href="images/food_planet.png">Food Planet</a></h3>
+							
 						</div>
 					</div>
 				</div>
 				<div class="col-md-6">
-					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/projet1.png);">
+					<div class="project img shadow ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/dashboard.png);">
 						<div class="overlay"></div>
 						<div class="text text-center p-4">
-							<h3><a href="images/projet1.png">Branding &amp; Illustration Design</a></h3>
-							<span>Web Design</span>
+							<h3><a href="images/dashboard.png">Page Administrateur</a></h3>
+							
 						</div>
 					</div>
 				</div>
+
 			</div>
 		</div>
 	</section>
@@ -762,7 +667,7 @@
 						<div class="card-body p-4 p-md-5 p-xl-6">
 							<div class="text-center mb-2-3 mb-lg-6">
 								<span class="section-title text-primary">FAQ's</span>
-								<h2 class="h1 mb-0 text-secondary">Frequently Asked Questions</h2>
+								<h2 class="h1 mb-0 text-secondary">Foire aux Questions</h2>
 							</div>
 							<div id="accordion" class="accordion-style">
 								<div class="card mb-3">
@@ -772,14 +677,13 @@
 										</h5>
 									</div>
 									<div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-bs-parent="#accordion">
-										<div class="card-body">
+										<div class="card-body" style="color:black;">
 										Je propose des solutions de développement web 
 										et mobile adaptées aux besoins spécifiques de 
-										chaque client. Je travaille avec des technologies comme HTML, CSS, JavaScript
-										 pour les projets en full-stack et des plateformes no-code comme 
-										 Bubble et Webflow pour des projets rapides et flexibles. Que vous ayez
-										  besoin d’un site vitrine, d’une boutique en ligne, ou d’une application 
-										  personnalisée, je suis là pour vous accompagner.
+										chaque client. Je travaille avec des technologies comme <strong style="color:black;">HTML, CSS, JavaScript, PHP</strong>
+										 pour les projets en full-stack et des plateformes no-code comme <strong style="color:black;">WordPress</strong> pour des projets rapides et flexibles. 
+										 Que vous ayez besoin <strong style="color:black;">d’un site vitrine, d’une boutique en ligne, ou d’une application 
+										  personnalisée</strong>, je suis là pour vous accompagner.
 
 
 										</div>
@@ -792,13 +696,12 @@
 										</h5>
 									</div>
 									<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-bs-parent="#accordion">
-										<div class="card-body">
+										<div class="card-body" style="color:black;">
 										La durée varie en fonction de la complexité du projet. 
-										Par exemple, un site web basique peut prendre entre 1 et 2 semaines, 
+										Par exemple, un site web basique (vitrine, porfolio, blog) peut prendre entre 1 et 2 semaines, 
 										tandis qu'un projet d’application peut nécessiter plusieurs mois. 
 										Le processus inclut généralement la phase de découverte, la planification, 
-										la conception, le développement, les tests, et les révisions. 
-										Je propose également une période de support après la livraison.
+										la conception, le développement, les tests, et les révisions du projet. 
 										</div>
 									</div>
 								</div>
@@ -809,12 +712,12 @@
 										</h5>
 									</div>
 									<div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-bs-parent="#accordion">
-										<div class="card-body">
+										<div class="card-body" style="color:black;">
 										La création d’une stratégie de community management repose sur une
-										 analyse approfondie de votre audience cible, des objectifs 
-										 de votre marque et des tendances du marché. J’établis un 
-										 calendrier de publication avec des visuels et des textes optimisés pour
-										  l’engagement. J’utilise des outils comme Hootsuite et Canva pour planifier 
+										 analyse approfondie de votre <strong style="color:black;">audience cible, des objectifs 
+										 de votre marque bien précis et des tendances du marché</strong>. J’établis un 
+										 <strong style="color:black;">calendrier de publication</strong> avec des visuels (images, infographies, vidéos) et des textes optimisés pour
+										  l’engagement. J’utilise des outils comme <strong style="color:black;">Notion</strong> et <strong style="color:black;">Photoshop</strong> pour planifier 
 										  et concevoir les contenus et je fournis des rapports de performance pour 
 										  mesurer l'impact.
 										</div>
@@ -827,11 +730,11 @@
 										</h5>
 									</div>
 									<div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-bs-parent="#accordion">
-										<div class="card-body">
+										<div class="card-body" style="color:black;">
 										Mes services incluent la rédaction d'articles optimisés pour le SEO, 
 										des descriptions de produits, et des pages de site web. 
 										Chaque contenu est optimisé pour les mots-clés pertinents grâce
-										 à des outils comme Yoast SEO et Ahrefs, afin d’assurer un bon
+										 à des outils comme <strong style="color:black;">Yoast SEO</strong>, <strong style="color:black;">Google Keyword Planner</strong>, <strong style="color:black;">Keyword Tool</strong>, etc..., afin d’assurer un bon
 										  positionnement dans les résultats de recherche.
 										   J’offre également une analyse des performances SEO pour 
 										   ajuster la stratégie au besoin.
@@ -845,13 +748,12 @@
 										</h5>
 									</div>
 									<div id="collapseFive" class="collapse" aria-labelledby="headingFive" data-bs-parent="#accordion">
-										<div class="card-body">
+										<div class="card-body" style="color:black;">
 										Oui, je propose des formations sur plusieurs sujets,
-										 notamment le développement no-code, la gestion des réseaux sociaux,
-										  le SEO, et les bases du design graphique. Les formations peuvent se 
+										 notamment le <em style="color:black;">développement web</em>, le <em style="color:black;">développement no-code</em>, le <em style="color:black;">Marketing Digital</em>,
+										 le <em style="color:black;">SEO</em>, et les <em style="color:black;">bases du design graphique</em>. Les formations peuvent se 
 										  faire en ligne ou en présentiel selon vos préférences et durent 
-										  généralement de 1 à 4 semaines. À la fin de chaque formation, 
-										  un certificat de participation est délivré.
+										  généralement 4 à 6 semaines.
 										</div>
 									</div>
 								</div>
@@ -869,7 +771,7 @@
 				<div class="col-md-7 heading-section text-center ftco-animate">
 					<span class="subheading">Contactez-nous!</span>
 					<h2 class="mb-4">Vous avez un projet?</h2>
-					<p><i>Ensemble concrétisons vos projets digitaux sur mesure</i></p>
+					<p style="color:black;"><i>Ensemble concrétisons vos projets digitaux sur mesure</i></p>
 				</div>
 			</div>
 
@@ -881,7 +783,7 @@
 								<span class="fa fa-map-marker"></span>
 							</div>
 							<div class="text">
-								<p><span>Adresse:</span> Bénin, Cotonou | Porto-Novo</p>
+								<p style="color:black;"><span>Adresse:</span> Bénin, Porto-Novo | Cotonou</p>
 							</div>
 						</div>
 						<div class="dbox w-100 d-flex">
@@ -889,7 +791,7 @@
 								<i class="fa fa-phone"></i>
 							</div>
 							<div class="text">
-								<p><span>Téléphone:</span> <a href="tel:+22953440531" target="_blank">+229 53440531</a></p>
+								<p><span>Téléphone:</span> <a href="tel:+2290153440531" target="_blank">+229 0153440531</a></p>
 							</div>
 						</div>
 						<div class="dbox w-100 d-flex">
@@ -963,8 +865,6 @@
 								} else {
 									echo "<p class='alert alert-danger'> Erreur lors de l'envoi du message.</p>";
 								}
-							} else {
-								echo "<p class='alert alert-danger'> Méthode non autorisée.</p>";
 							}
 						?>
 
@@ -986,10 +886,10 @@
 			</div>
 			<div class="col-md text-center">
 			<ul class="ftco-footer-social list-unstyled mt-2">
-							<li class="ftco-animate"><a href="#" target="_blank"><span class="fa fa-twitter"></span></a></li>
-							<li class="ftco-animate"><a href="#" target="_blank"><span class="fa fa-facebook"></span></a></li>
-							<li class="ftco-animate"><a href="#" target="_blank"><span class="fa fa-instagram"></span></a></li>
-							<li class="ftco-animate"><a href="#" target="_blank"><span class="fa fa-whatsapp"></span></a></li>
+							<li class="ftco-animate"><a href="https://wa.me/+22953440531" target="_blank" title="Compte WhatsApp"><span class="fa fa-whatsapp"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.facebook.com/profile.php?id=100084141812696&mibextid=LQQJ4d" target="_blank" title="Profil Facebook"><span class="fa fa-facebook"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.instagram.com/johnklutse023?igsh=emlsamlxNGF2YXh0&utm_source=qr" target="_blank" title="Profil Instagram"><span class="fa fa-instagram"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.linkedin.com/in/john-klutse-371719224?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" title="Compte Linkedin"><span class="fa fa-linkedin"></span></a></li>
 						</ul>
 			</div>
 			
